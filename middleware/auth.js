@@ -1,4 +1,5 @@
 const jwt = require("jsonwebtoken");
+//auth
 
 module.exports = function(req,res,next){
 

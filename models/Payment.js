@@ -1,4 +1,5 @@
 const mongoose = require("mongoose");
+//payment
 
 const paymentSchema = new mongoose.Schema({
     invoice: {

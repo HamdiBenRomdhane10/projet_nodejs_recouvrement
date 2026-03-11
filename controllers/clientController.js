@@ -1,4 +1,5 @@
 const Client = require("../models/Client");
+//clientController
 
 exports.getClients = async(req,res)=>{
     const clients = await Client.find();
